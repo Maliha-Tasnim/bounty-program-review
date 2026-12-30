@@ -1,0 +1,15 @@
+{
+  "name": "bounty-program-review",
+  "version": "1.0.0",
+  "description": "Turns a bug bounty program's reports into a one-page monthly review: is the backlog shrinking, what stands out, who does what next",
+  "main": "src/review.js",
+  "scripts": {
+    "review": "node src/cli.js",
+    "demo": "node data/make-demo.js",
+    "build": "node automation/build.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "author": "Maliha Tasnim",
+  "license": "MIT"
+}
